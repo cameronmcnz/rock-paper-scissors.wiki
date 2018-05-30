@@ -1,5 +1,8 @@
 If Jenkins is running locally, this might work:
 
+http://localhost:8080/env-vars.html
+
+## Environment Variables
 
 
 echo "BUILD_NUMBER" :: %BUILD_NUMBER%
