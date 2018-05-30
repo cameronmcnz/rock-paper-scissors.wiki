@@ -21,7 +21,9 @@ Create a folder off the C:\\ drive named _jenkins and drop the jenkins.war file 
 Then take a look at these two tutorials which talk about installing Jenkins and creating a job. Just read them, don't try to replicate them. We'll do something very similar in an instructor led demo/lab.
 
 [Installing Jenkins](https://www.theserverside.com/tutorial/Need-a-CI-tool-Heres-a-Jenkins-tutorial-for-beginners)
+
 [Installing Jenkins video](https://searchsoftwarequality.techtarget.com/video/Learn-how-to-install-Jenkins-CI-to-enhance-your-DevOps-skills)
 
 [Create a simple Jenkins job](https://www.theserverside.com/tutorial/Create-a-Jenkins-build-job-A-CI-tutorial-for-beginners)
+
 [Creating a Jenkins job video](https://searchsoftwarequality.techtarget.com/video/How-to-create-CI-builds-with-the-Jenkins-freestyle-project)
