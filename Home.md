@@ -1,6 +1,8 @@
 # Welcome!!!
 
-Welcome to the rock-paper-scissors wiki!
+Welcome to the rock-paper-scissors wiki! Bookmark this page, you will come back to it often:
+
+https://github.com/cameronmcnz/rock-paper-scissors/wiki
 
 ## Virtual machine assignments
 
@@ -11,6 +13,8 @@ Here are your virtual machine assignments. Log in and get familiar with the envi
 Here's a link to the WebEx as well:
 
 https://agci.webex.com/agci/k2/j.php?MTID=t72f39de71ddcc6e58254049999602089   
+
+Session id: 593 350 124
 
 
 ## Download Jenkins!!!
