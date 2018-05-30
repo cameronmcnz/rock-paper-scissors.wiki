@@ -1,6 +1,6 @@
 # Welcome!!!
 
-Welcome to the rock-paper-scissors wiki! Bookmark this page, you will come back to it often:
+Welcome to the Learning Jenkins Wiki! Bookmark this page, you will come back to it often:
 
 https://github.com/cameronmcnz/rock-paper-scissors/wiki  ( **bit.ly/2shHA2I** )
 
