@@ -1,3 +1,6 @@
+If Jenkins is running locally, this might work:
+
+
 
 echo "BUILD_NUMBER" :: %BUILD_NUMBER%
 
