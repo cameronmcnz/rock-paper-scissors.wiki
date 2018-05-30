@@ -1,12 +1,22 @@
+# Welcome!!!
+
 Welcome to the rock-paper-scissors wiki!
 
-To start off, you need to download the Jenkins war file **in your virtual machine**.
+## Virtual machine assignments
+
+Here are your virtual machine assignments. Log in and get familiar with the environment:
 
 [(Virtual Machine Assignments)](https://github.com/cameronmcnz/rock-paper-scissors/wiki/Virtual-Machine-Assignments)
+
+## Download Jenkins!!!
+
+To start off, you need to download the Jenkins war file **in your virtual machine**.
 
 [http://updates.jenkins-ci.org/latest/jenkins.war](http://updates.jenkins-ci.org/latest/jenkins.war)
 
 Create a folder off the C:\\ drive named _jenkins and drop the jenkins.war file in there.
+
+## Do some reading...
 
 Then take a look at these two tutorials which talk about installing Jenkins and creating a job. Just read them, don't try to replicate them. We'll do something very similar in an instructor led demo/lab.
 
