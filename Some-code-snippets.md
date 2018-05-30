@@ -6,13 +6,12 @@ https://github.com/cameronmcnz/rock-paper-scissors.git
 
 ## Code for generating JavaDoc:
 
-echo "Running JavaDoc on Git Jenkins integration job..."
 
 dir /s /b *.java > file.lst
 
 javadoc -d C:\\_javadoc @file.lst
 
-echo "Done Git Jenkins integration job..."
+
 
 
 
@@ -28,13 +27,11 @@ javadoc_location
 
 IF "**%generate_javadoc%**"=="true" (
 
-echo "Running JavaDoc on Git Jenkins integration job..."
 
 dir /s /b *.java >file.lst
 
 javadoc -d **%javadoc_location%** @file.lst
 
-echo "Done Git Jenkins integration job..."
 
 )
 
