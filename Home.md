@@ -23,6 +23,8 @@ Create a folder off the C:\\ drive named _jenkins and drop the jenkins.war file 
 
 ## Do some reading...
 
+Flip through pages 17-36 of the student guide. It's an overview of Agile and DevOps. We are going to jump right into a Jenkins installation this morning. We will do a review of these concepts as we move through the course.
+
 Then take a look at these two tutorials which talk about installing Jenkins and creating a job. Just read them, don't try to replicate them. We'll do something very similar in an instructor led demo/lab.
 
 [Installing Jenkins](https://www.theserverside.com/tutorial/Need-a-CI-tool-Heres-a-Jenkins-tutorial-for-beginners)
