@@ -1,5 +1,10 @@
 # Welcome!!!
 
+Here is a link to the setup files:
+
+https://www.dropbox.com/s/pbqsv7zbyfb37xp/IN1502_Setup.zip
+
+
 Welcome to the Learning Jenkins Wiki! Bookmark this page, you will come back to it often:
 
 https://github.com/cameronmcnz/rock-paper-scissors/wiki  ( **bit.ly/2shHA2I** )
