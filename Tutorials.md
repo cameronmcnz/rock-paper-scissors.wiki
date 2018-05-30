@@ -8,10 +8,10 @@ https://www.theserverside.com/tutorial/Create-a-Jenkins-build-job-A-CI-tutorial-
 https://searchsoftwarequality.techtarget.com/video/How-to-create-CI-builds-with-the-Jenkins-freestyle-project
 
 
-Installing Maven and building apps
+## Installing Maven and building apps
 https://www.theserverside.com/tutorial/How-to-install-Maven-and-build-apps-with-the-mvn-command-line
 
-Why you need to learn Maven
+## Why you need to learn Maven
 https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Learn-Maven-and-master-the-build-tools-fundamental-concepts
 
 
