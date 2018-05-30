@@ -1,5 +1,9 @@
 Note: Sometimes the Wiki eliminates slashes and less than or greater than signs. Be on your toes!
 
+## Github URL:
+
+https://github.com/cameronmcnz/rock-paper-scissors.git
+
 ## Code for generating JavaDoc:
 
 echo "Running JavaDoc on Git Jenkins integration job..."
