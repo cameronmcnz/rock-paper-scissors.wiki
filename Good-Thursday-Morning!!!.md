@@ -1,6 +1,6 @@
 # Good Morning!
 
-Let's start off the morning with a test of your skills. Can you create a new Freestyle Job that prints out all of the Jenkins environment variables?
+Let's start off the morning with a test of your skills. Can you create a new Freestyle Job that prints out all of the Jenkins environment variables? _Work on this as soon as you log in to the virtual classroom this morning._ We will take it up formally and **do it together around 8:50** (Give everyone a chance to log in and configure their WebEx properly)
 
 ## Job description
 
