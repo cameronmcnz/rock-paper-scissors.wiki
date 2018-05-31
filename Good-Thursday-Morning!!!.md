@@ -14,6 +14,9 @@ https://github.com/cameronmcnz/rock-paper-scissors/wiki/Environment-Variables
 
 Oh, and I forgot to mention, there's a video that steps you through it!
 
+https://www.youtube.com/watch?v=DB5va3xpfoI
+
+
 ## A few questions
 
 When you're done, you should be able to answer questions such as:
