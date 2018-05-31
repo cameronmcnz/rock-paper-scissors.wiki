@@ -5,7 +5,9 @@ Let's start off the morning with a test of your skills. Can you create a new Fre
 ## Job description
 
 `**Job Type:** Freestyle`
+
 `**Job Name:** Environment-Check`
+
 `**Post Build Action:** All of these echo statements listed on this Wiki page:`
 
 https://github.com/cameronmcnz/rock-paper-scissors/wiki/Environment-Variables
