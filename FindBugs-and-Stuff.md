@@ -4,6 +4,10 @@ https://github.com/cameronmcnz/rock-paper-scissors.git
 
 roshambo\pom.xml
 
-findbugs:findbugs
+clean install findbugs:findbugs
 
 x Publish FindBugs analysis results
+
+CheckStyle
+
+clean install checkstyle:checkstyle
