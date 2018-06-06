@@ -8,7 +8,7 @@ Let's start off the morning with a test of your skills. Can you create a new Fre
 
 `**Job Name:** Environment-Check`
 
-`**Post Build Action:** All of these echo statements listed on this Wiki page:`
+`**Build Action:** All of these echo statements listed on this Wiki page:`
 
 https://github.com/cameronmcnz/rock-paper-scissors/wiki/Environment-Variables
 
