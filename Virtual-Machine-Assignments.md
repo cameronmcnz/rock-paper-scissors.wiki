@@ -8,7 +8,7 @@ Provide your assigned number. Then provided your name. That will bring you to th
 **DO NOT** log in to the Windows machine as testuser.
 
 Use: 
-**user: administrator	**
+**user: administrator**
 **password:training**	
 
 Here are your assigned VMs:
