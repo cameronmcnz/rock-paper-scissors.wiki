@@ -1,3 +1,7 @@
+Boomark this page within your VM. Here's a short URL to get to it:
+
+https://bit.ly/2shHA2I
+
 # Welcome!!!
 
 Here is a link to the setup files:
