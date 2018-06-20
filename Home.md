@@ -36,6 +36,8 @@ Flip through pages 17-36 of the student guide. It's an overview of Agile and Dev
 
 Then take a look at these two tutorials which talk about installing Jenkins and creating a job. Just read them, don't try to replicate them. We'll do something very similar in an instructor led demo/lab.
 
+
+
 [Installing Jenkins](https://www.theserverside.com/tutorial/Need-a-CI-tool-Heres-a-Jenkins-tutorial-for-beginners)
 
 [Installing Jenkins video](https://searchsoftwarequality.techtarget.com/video/Learn-how-to-install-Jenkins-CI-to-enhance-your-DevOps-skills)
