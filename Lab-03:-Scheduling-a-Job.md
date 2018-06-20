@@ -1,0 +1,1 @@
+Step 3 shows a Maven project selected, but this is supposed to be a **Freestyle** project.
