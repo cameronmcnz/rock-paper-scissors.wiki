@@ -45,3 +45,5 @@ Then take a look at these two tutorials which talk about installing Jenkins and 
 [Create a simple Jenkins job](https://www.theserverside.com/tutorial/Create-a-Jenkins-build-job-A-CI-tutorial-for-beginners)
 
 [Creating a Jenkins job video](https://searchsoftwarequality.techtarget.com/video/How-to-create-CI-builds-with-the-Jenkins-freestyle-project)
+
+[Dealing with Jenkins environment variables](https://www.theserverside.com/tutorial/Jenkins-environment-variables-list-for-shell-script-build-jobs)
