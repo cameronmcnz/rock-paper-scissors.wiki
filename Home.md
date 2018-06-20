@@ -1,8 +1,6 @@
 # Welcome!!!
 
-Here is a link to the setup files:
 
-https://www.dropbox.com/s/pbqsv7zbyfb37xp/IN1502_Setup.zip
 
 
 Welcome to the Learning Jenkins Wiki! Bookmark this page, you will come back to it often:
@@ -46,3 +44,7 @@ Then take a look at these two tutorials which talk about installing Jenkins and 
 [Creating a Jenkins job video](https://searchsoftwarequality.techtarget.com/video/How-to-create-CI-builds-with-the-Jenkins-freestyle-project)
 
 [Dealing with Jenkins environment variables](https://www.theserverside.com/tutorial/Jenkins-environment-variables-list-for-shell-script-build-jobs)
+
+Here is a link to the setup files if you want to do things locally:
+
+https://www.dropbox.com/s/pbqsv7zbyfb37xp/IN1502_Setup.zip
