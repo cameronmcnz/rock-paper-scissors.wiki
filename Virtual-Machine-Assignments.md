@@ -1,41 +1,51 @@
-Here are your assigned VMs:
+
+Here is the link:
 
 https://teksystems.instructorled.training
 
+Provide your assigned number. Then provided your name. That will bring you to the portal. Then open your VM and login with user: administrator pw: training
 
-Juli   4376658801
+**DO NOT** log in to the Windows machine as testuser.
 
-Sanon  4376658802
+Use: 
+**user: administrator	**
+**password:training**	
 
-Venu	4376658803
+Here are your assigned VMs:
 
-Todd  4376658804
+VENKATA RAJENDRA	2074894101
 
-Andrei  4376658805
+KIMBERLY	2074894102
 
-David  4376658806
+MICHAEL	2074894103
 
-Abu  4376658807
+BILL	2074894104
 
-Anupama  4376658808
+BHARATHI	2074894105
 
-Nathan  4376658809
+GANESH	2074894106
 
-Brian  4376658810
+UMA MAHESWARA RAO	2074894107
 
-Pavan  4376658811
+MATTHEW	2074894108
 
-Sindhu  4376658812
+JOHN	2074894109
 
-Kati  4376658813
+JAMES	2074894110
 
-Rishi  4376658814
+AMAR	2074894111
 
-Randy  43766588015
+SAMPAT	2074894112
 
-Nate  43766588016
+DAVID	2074894113
 
+GANESAN	2074894114
 
+RANIPRIYA	2074894115
+
+ANDREW	2074894116
 
 user: administrator	
 password:training	
+
+Here's a link to the dropbox folder with videos: https://bit.ly/2K3ORKy
