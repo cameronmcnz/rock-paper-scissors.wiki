@@ -14,5 +14,8 @@ https://www.theserverside.com/tutorial/How-to-install-Maven-and-build-apps-with-
 ## Why you need to learn Maven
 https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Learn-Maven-and-master-the-build-tools-fundamental-concepts
 
+## Jacoco and Maven
+https://searchsoftwarequality.techtarget.com/video/Run-code-complexity-tools-and-Java-coverage-tests-with-Maven
+
 
 
